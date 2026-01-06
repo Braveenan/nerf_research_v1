@@ -1,0 +1,50 @@
+2025-11-16 17:19:04,309 - MainThread - WARNING - No API keys provided. Skipping intensity provider initialization.
+2025-11-16 17:19:04,389 - MainThread - WARNING - No carbon intensity provider specified. Using average carbon intensity for US: 383.55 gCO2eq/kWh.
+2025-11-16 17:19:04,406 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:09,412 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:14,419 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:19,427 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:24,434 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:29,450 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:34,461 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj
+2025-11-16 17:19:39,468 - CarbonTrackerThread - CRITICAL - Could not read CPU/DRAM energy consumption due to lack of read-permissions.
+	Please run the following command(s): 
+		sudo chmod +r /sys/class/powercap/intel-rapl:1/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:0/energy_uj
+		sudo chmod +r /sys/class/powercap/intel-rapl:1:0/energy_uj

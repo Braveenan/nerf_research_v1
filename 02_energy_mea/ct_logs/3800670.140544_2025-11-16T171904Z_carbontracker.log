@@ -1,0 +1,36 @@
+2025-11-16 17:19:04 - carbontracker version 2.4.2
+2025-11-16 17:19:04 - Only predicted and actual consumptions are multiplied by a PUE coefficient of 1.58 (Daniel Bizo, 2023, Uptime Institute Global Data Center Survey).
+2025-11-16 17:19:04 - The following components were found: CPU with device(s) cpu:1, dram:0, cpu:0, dram:1.
+2025-11-16 17:19:04 - Monitoring thread started.
+2025-11-16 17:19:07 - Epoch 1:
+2025-11-16 17:19:07 - Duration: 0:00:03.51
+2025-11-16 17:19:07 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:11 - Epoch 2:
+2025-11-16 17:19:11 - Duration: 0:00:03.53
+2025-11-16 17:19:11 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:14 - Epoch 3:
+2025-11-16 17:19:14 - Duration: 0:00:03.54
+2025-11-16 17:19:14 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:18 - Epoch 4:
+2025-11-16 17:19:18 - Duration: 0:00:03.53
+2025-11-16 17:19:18 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:22 - Epoch 5:
+2025-11-16 17:19:22 - Duration: 0:00:03.52
+2025-11-16 17:19:22 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:25 - Epoch 6:
+2025-11-16 17:19:25 - Duration: 0:00:03.63
+2025-11-16 17:19:25 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:29 - Epoch 7:
+2025-11-16 17:19:29 - Duration: 0:00:03.53
+2025-11-16 17:19:29 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:32 - Epoch 8:
+2025-11-16 17:19:32 - Duration: 0:00:03.54
+2025-11-16 17:19:32 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:36 - Epoch 9:
+2025-11-16 17:19:36 - Duration: 0:00:03.52
+2025-11-16 17:19:36 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:39 - Epoch 10:
+2025-11-16 17:19:39 - Duration: 0:00:03.50
+2025-11-16 17:19:39 - Average power usage (W) for cpu: 0.0
+2025-11-16 17:19:39 - Carbon intensities (gCO2eq/kWh) fetched every 900 s at detected location Athens, Georgia, US: [383.5492]
+2025-11-16 17:19:39 - Monitoring thread ended.

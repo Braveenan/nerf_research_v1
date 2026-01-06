@@ -27,6 +27,9 @@
 # Ignore all .tif files
 *.tif
 
+# Ignore all .npz files
+*.npz
+
 # Ignore Python cache files
 *.pyc
 **/*.pyc
